@@ -396,5 +396,3 @@ hyperfine --warmup 3 './target/release/problem_1621 < tests/inout/5.in'
 ```
 
 ---
-
-*Report generated for CSES 1621 Distinct Numbers — Rust Dual-Algorithm Implementation*
