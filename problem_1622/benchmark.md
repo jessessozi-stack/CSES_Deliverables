@@ -252,4 +252,3 @@ Algorithm 2 (BTreeSet Permutation Swapping): 925.659µs
 - **Lexicographical Order**: Dictionary order (`a < b < ... < z`)
 
 ---
-*Report generated from empirical measurements on release builds. Individual run times may vary by ±10% due to system noise.*
